@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+input {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.message {
+    padding: 5px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.my-msg {
+    background-color: #ab05059f;
+    text-align: right;
+}
+
+.their-msg {
+    background-color: #5b348eb4;
+    text-align: left;
+}
+
+.user-link {
+    display: block;
+    padding: 5px;
+    background: #f0f0f0;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.user-link:hover { 
+    background: #007bff;
+    color: white;
+    
+}
+
+.active-user {
+   background: #ddd;
+    color: black;
+}
+
+#searchArea {
+    padding: 5px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#searchInput {
+    padding: 8px;
+}
+
+#clearSearchBtn {
+    background: #dc3545;
+    color: white;
+    border: none;
+}
+#clearSearchBtn:hover {
+    background: #9e2632;
+    color: white;
+    border: none;
+}
+

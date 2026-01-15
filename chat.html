@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="page-chat">
+    <div style="margin-bottom: 20px;">
+        Logged in as: <b id="myUsername"></b> 
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+    <table width="100%" border="1" cellpadding="10" style="border-collapse: collapse;">
+        <tr>
+            <td width="30%" valign="top">
+                <h3>Users</h3>
+                <div id="userList">Loading...</div>
+            </td>
+            <td width="70%" valign="top">
+                <h3 id="chatHeader">Select a user to chat</h3>
+                
+                <div id="searchArea" style="display:none; margin-bottom: 10px;">
+                    <input type="text" id="searchInput" placeholder="Search messages..." style="width: 50%;">
+                    <button id="searchBtn" type="button">Search</button>
+                    <button id="clearSearchBtn" type="button">Clear</button>
+                </div>
+                
+                <div id="messages" style="height: 300px; overflow-y: scroll; border: 1px solid #ccc; margin-bottom: 10px;"></div>
+                
+                <div id="inputArea" style="display:none; margin-top: 10px;">
+                    <input type="text" id="msgInput" placeholder="Type a message..." style="width: 70%;">
+                    <button id="sendBtn" type="button">Send</button>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
